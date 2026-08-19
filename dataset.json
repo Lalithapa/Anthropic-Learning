@@ -1,0 +1,80 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "68",
+      "goal": "Marathon runner - carbohydrate loading and endurance fueling for 42km race tomorrow",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Total daily calories meet or exceed 3500 kcal requirement",
+      "Carbohydrates comprise 60-70% of total calories (emphasis on carb-loading)",
+      "Includes hydration recommendations aligned with endurance athlete needs",
+      "Meal plan is compact and covers all three meals plus snacks for one day"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a high-endurance athlete (marathon runner) requiring 3500+ calories with emphasis on carbohydrate loading and hydration"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "85 kg",
+      "goal": "Muscle recovery and strength gains with high protein intake",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan covers all meals for one full day with specific food items",
+      "Protein content is prioritized across meals (minimum 40% of total daily calories)",
+      "Includes macronutrient breakdown or guidance supporting muscle recovery for a weightlifter"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a strength/power athlete (weightlifter) needing protein-focused meals for muscle recovery with specific macronutrient ratios"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "78 kg",
+      "goal": "Optimize performance and recovery for competitive swimming training",
+      "restrictions": "Lactose intolerant"
+    },
+    "solution_criteria": [
+      "Includes pre-training, during-training, and post-training meals with appropriate timing",
+      "Accounts for lactose intolerance in all meal suggestions",
+      "Provides a complete 1-day meal plan in compact format",
+      "Meals support endurance and muscle recovery appropriate for a swimmer"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a sport-specific athlete (swimmer) including pre-training, during-training, and post-training meal timing considerations"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "75",
+      "goal": "endurance performance with muscle maintenance",
+      "restrictions": "vegetarian, no nuts or nut butters"
+    },
+    "solution_criteria": [
+      "All meals use affordable whole foods with minimal waste (e.g., bulk grains, seasonal produce, eggs)",
+      "Total daily calories and macronutrient distribution support endurance performance and muscle maintenance",
+      "Plan is compact and practical for a single day with clear meal timing"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a budget-conscious athlete requiring affordable whole foods and minimal food waste while meeting performance nutrition needs"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "72",
+      "goal": "Build muscle and improve endurance for competitive cycling",
+      "restrictions": "Vegan, allergic to tree nuts"
+    },
+    "solution_criteria": [
+      "Meal plan accommodates vegan diet and avoids all tree nuts",
+      "Provides sufficient protein for muscle building from plant-based sources",
+      "Includes 3 meals and snacks distributed throughout the day",
+      "Supports both muscle gain and endurance performance goals"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with an athlete having dietary restrictions (vegetarian/vegan or food allergies) to verify the plan accommodates both performance goals and constraints"
+  }
+]
